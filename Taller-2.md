@@ -6,4 +6,4 @@
 
 ### Integrantes
 - Mateo Martínez
-- Isaias Silva
+- Isaías Silva
